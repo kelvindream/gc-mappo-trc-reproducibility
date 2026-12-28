@@ -1,0 +1,37 @@
+{
+  "assets": [
+    {
+      "path": "nets/RESCO/cologne8/cologne8.net.xml",
+      "sha256": "687c7d04f63a377fa06b2d62f1b96fa2d612d384664013f6a4bb9a3c7d03dcec"
+    },
+    {
+      "path": "nets/RESCO/cologne8/cologne8.rou.xml",
+      "sha256": "4c0c85a7f8f89d7aeba18a5a07a35ea0720f0d459de05415ee9f877ab102e9ae"
+    },
+    {
+      "path": "nets/RESCO/cologne8/cologne8.sumocfg",
+      "sha256": "5d43ea1024362590348eafa98eb41528fc9468bff99f9fce08adb077e9b375c9"
+    },
+    {
+      "path": "nets/RESCO/ingolstadt7/ingolstadt7.net.xml",
+      "sha256": "dc3b64f34668ea4f16c36cc734b10235b6876e8bd219735442a5449f0573461b"
+    },
+    {
+      "path": "nets/RESCO/ingolstadt7/ingolstadt7.rou.xml",
+      "sha256": "1ff27554bfb87b59bdb8c00b590d2aa4605c4afbd1b3e2a36a669c05ade444f2"
+    },
+    {
+      "path": "nets/RESCO/ingolstadt7/ingolstadt7.sumocfg",
+      "sha256": "c1167107ed477b91211a553994a4bbeebe1cd7643df4937a39526ac39d6f6e72"
+    }
+  ],
+  "licenses": {
+    "cologne8": "CC BY-NC-SA 3.0",
+    "ingolstadt7": "GPL-3.0 (as retained with the asset)"
+  },
+  "redistributed_assets": false,
+  "schema": "gc-mappo.resco-upstream-assets.v1",
+  "source_commit": "f1ed9a174f8de41fc9d8689373b836bc882570dc",
+  "source_repository": "https://github.com/Pi-Star-Lab/RESCO.git",
+  "version": "v4.3-r3.1"
+}

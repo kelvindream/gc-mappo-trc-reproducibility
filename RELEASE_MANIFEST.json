@@ -1,0 +1,216 @@
+{
+  "files": [
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/LICENSE",
+      "sha256": "93dfab114b1f2cabc2ef45892f98ef9f72ae662146e5e36e8c50b06a44a51660",
+      "size_bytes": 164,
+      "source": "generated release metadata"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/README.md",
+      "sha256": "d90b6f52d3ea4178feb7f2bb7c2ea9b4ff58968bb582f2e644ba8dbd10bf2b58",
+      "size_bytes": 343,
+      "source": "generated release metadata"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/paper/archival_v43/public_method_mapping_v4_3.json",
+      "sha256": "84cb6ec5ca823e6e43c2df8b1f4211dd21d1cefe5eac1c218e3897c74ef31c48",
+      "size_bytes": 478,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/paper/figures/figure2_seed_source_data.tsv",
+      "sha256": "f049d8004105368faf1e82040cf7b91257b86ce90fdf52a14c84632ad59c3be2",
+      "size_bytes": 2455,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/paper/figures/figure_source_data.tsv",
+      "sha256": "ba85cfa4b2311a2ff96e975d7c1c961c84ac34ec3c8e379f623b8534192fe17f",
+      "size_bytes": 8801,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/paper/statistical_sensitivity_v43.tsv",
+      "sha256": "92b60169822f854c9899cf27f4cb6577568c9f2726602d1d46a2d693eeb806dd",
+      "size_bytes": 1784,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/results/protocol_v43/analysis/blind_summary_pre_unblinding.json",
+      "sha256": "4c7f6c9c48f4c48641e836d37dd5433c98acd43a9c0c0c3d7959068101954d5d",
+      "size_bytes": 2417,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/results/protocol_v43/analysis/blinded_statistics_v4_3.json",
+      "sha256": "385fdd94c6f0a997033a47f234732cb2a13f20343f1e8b2149e7d563ff770535",
+      "size_bytes": 26942,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/results/protocol_v43/analysis/reporting_statistics_v4_3.json",
+      "sha256": "d37ba82bf3ad7b6234cf61ab398f70d247f1d8e163cab87ac38a914a14f203b3",
+      "size_bytes": 25555,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/results/protocol_v43/analysis/unblinded_statistics_v4_3.json",
+      "sha256": "36f0d670d3417c4b7e765e68af4392c3285316a5f6281a846b81c7b0f40a42a6",
+      "size_bytes": 27888,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/results/protocol_v43/analysis/unblinding_event.json",
+      "sha256": "f2ca42581e4436e5637f1822a0874b3358cca9e4ad866c133528fbe4038db05a",
+      "size_bytes": 3109,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/results/protocol_v43/assets/anonymous_contrasts.json",
+      "sha256": "af12fe957622d54822a4000a5d764dac2badb685630019e3eb59092d81208b3c",
+      "size_bytes": 761,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "CC-BY-4.0",
+      "path": "evidence/task_metrics_v4_3.json",
+      "sha256": "db3a2391d5f6e20dab91678c4c9a99edfafdeda70f9add5f93ef938ca4af20ae",
+      "size_bytes": 141128,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/LICENSE",
+      "sha256": "7a4aa1fd45d0a67379527e5528a1d1f07b4f9e846b12ed8e46d64dc2e6d57732",
+      "size_bytes": 1078,
+      "source": "generated release metadata"
+    },
+    {
+      "license": "MIT",
+      "path": "software/README.md",
+      "sha256": "c56f2b18984ac20340f56561ae92f29560177fc4a208e0262c961e8e23a8d7bd",
+      "size_bytes": 273,
+      "source": "generated release metadata"
+    },
+    {
+      "license": "MIT",
+      "path": "software/paper/figures/build_v43_figures.py",
+      "sha256": "c73ddae82f680d014b358e99d256dc2791194ced5438fb4356da55ce05fd52d0",
+      "size_bytes": 24241,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/protocol_v41.py",
+      "sha256": "9d309239fefedfbb78b09e72e614ade01fb48fe0c3d740e02488a45317280046",
+      "size_bytes": 54375,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/protocol_v42.py",
+      "sha256": "11259948bca7d7808746e06f75cd502104a549677781df502c1a587b5d69db1f",
+      "size_bytes": 20044,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/protocol_v43.py",
+      "sha256": "96c772ff2a42798627c7db0cb0046fc6c6d4e6bbc30e3977205f335eeb5cd28f",
+      "size_bytes": 26599,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/test_protocol_v43_core.py",
+      "sha256": "13ee3a8430724ef66cfbd802bc402f030140dfed1cfef2560355e07a28271473",
+      "size_bytes": 6281,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/test_protocol_v43_statistics.py",
+      "sha256": "f3764950a8845d254f06a7295720f81cb4b8cd3e9b57bf4a8b20ae62f201e727",
+      "size_bytes": 6535,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/tools/analyze_protocol_v43.py",
+      "sha256": "df6891c2c3c9b95a75aa43cb2ad731181771dab2bff94892adbf2415f4ee14d4",
+      "size_bytes": 7284,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/tools/build_protocol_v43_analysis_package.py",
+      "sha256": "6f1e9912028ed8b05e99a49882399e013fdfeb696394328ce23adb38c0cde783",
+      "size_bytes": 6199,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/tools/figure_panel_alignment.py",
+      "sha256": "94e4be711166c5680c2b0e480961c7b720400ff29fd7e248eccaf4b1b6aa0b28",
+      "size_bytes": 16808,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/tools/protocol_v43_statistics.py",
+      "sha256": "e90e47b76725b3dbee9ab87e3f5a69a2312eb84af5b0203828a3b8d49f9af472",
+      "size_bytes": 8203,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "MIT",
+      "path": "software/tools/statistical_sensitivity_v43.py",
+      "sha256": "05dacbce200e9388130a0f047632bc639bc0227a05385d529d7d25e2ba9bfb8f",
+      "size_bytes": 8202,
+      "source": "GC-MAPPO frozen v4.3 source"
+    },
+    {
+      "license": "upstream-metadata/mixed",
+      "path": "upstream-assets/README.md",
+      "sha256": "abd305022e0b7000ec12468899cc4af213d7f83f9019a55e59f8bf3940d342d8",
+      "size_bytes": 286,
+      "source": "RESCO upstream inventory or generated release metadata"
+    },
+    {
+      "license": "upstream-metadata/mixed",
+      "path": "upstream-assets/RESCO_ASSET_MANIFEST.json",
+      "sha256": "278b261646c8936972eda8e70a2c309c441293b18962de3970e9e0763ff557ff",
+      "size_bytes": 1291,
+      "source": "RESCO upstream inventory or generated release metadata"
+    },
+    {
+      "license": "upstream-metadata/mixed",
+      "path": "upstream-assets/licenses/cologne8-CC-BY-NC-SA-3.0.txt",
+      "sha256": "306b7b320c107562dd5d8a25494513f55a2f372dcbff7debac568f617785a9b6",
+      "size_bytes": 136,
+      "source": "RESCO upstream inventory or generated release metadata"
+    },
+    {
+      "license": "upstream-metadata/mixed",
+      "path": "upstream-assets/licenses/ingolstadt7-GPL-3.0.txt",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "size_bytes": 35149,
+      "source": "RESCO upstream inventory or generated release metadata"
+    }
+  ],
+  "schema": "gc-mappo.trc-release-manifest.v1",
+  "version": "v4.3-r3.1"
+}
